@@ -18,19 +18,16 @@ This repository contains a simple front-end "online store" created for practice 
 - Responsive product listing UI (HTML + CSS)
 - Basic client-side interactivity (JavaScript)
   - Add-to-cart UI updates (client-side only)
-  - Product detail modal or simple detail view
+  - Product detail modal
 - Static assets and styling for practicing layout and visual design
 
-## Project structure (example)
+## Project structure
 
 The repository follows a simple static site layout, for example:
 
 - index.html — main entry
-- /css — stylesheets
-- /js — JavaScript files for UI and interactivity
-- /assets — images and other static assets
-
-Adjust paths to match the repository if needed.
+- script.js — website logic
+- style.css — website design
 
 ## Getting started (run locally)
 
@@ -82,11 +79,6 @@ Use GitHub Issues to report UI bugs, suggest improvements, or ask questions abou
 ## License
 
 If you want a permissive open-source license, consider the MIT License. Include a LICENSE file with the full license text if you choose.
-
-## Acknowledgements
-
-- Built for practice and learning.
-- Thanks to any tutorials or design references you used while building this project.
 
 ## Disclaimer
 
