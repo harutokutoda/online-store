@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Shop - Premium Footwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">test<span>shop</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="cart-icon" onclick="showCart()" aria-label="View Cart">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Step Into <span>Style</span></h1>
+                <p>Discover the latest trends in footwear. Premium quality, unbeatable prices, and unmatched comfort.</p>
+                <a href="#products" class="btn">Shop Now</a>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Handpicked just for you</p>
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterProducts('all', event)">All</button>
+                <button class="filter-btn" onclick="filterProducts('sneakers', event)">Sneakers</button>
+                <button class="filter-btn" onclick="filterProducts('running', event)">Running</button>
+                <button class="filter-btn" onclick="filterProducts('casual', event)">Casual</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 test shop. Made with care for junior devs.</p>
+    </footer>
+
+    <div class="overlay" id="overlay" onclick="hideCart()"></div>
+    
+    <div class="cart-popup" id="cartPopup">
+        <h3>Your Cart</h3>
+        <p>You have <span id="popupCount">0</span> items in your cart.</p>
+        <button class="btn" onclick="hideCart()">Continue Shopping</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
